@@ -1,49 +1,80 @@
-*.class
-*.log
-*.pyc
-*.pyo
+# OS and editor noise
+.DS_Store
+Thumbs.db
 *.swp
 *.swo
 *.tmp
 *.temp
-.DS_Store
-Thumbs.db
+*.orig
 .atom/
-.build/
-.buildlog/
-.history
+.history/
+.idea/
 .svn/
-.swiftpm/
-migrate_working_dir/
-
+.vscode/
 *.iml
 *.ipr
 *.iws
-.idea/
-.vscode/
 
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# Dart and Flutter tooling
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
-.pub-cache/
 .pub/
+.pub-cache/
+.build/
+.buildlog/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.packages
+.swiftpm/
+
+# Build outputs
 /build/
 /coverage/
-
-app.*.symbols
 app.*.map.json
+app.*.symbols
 
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Android / iOS signing and generated artifacts
+android/key.properties
+*.jks
+*.keystore
+*.mobileprovision
+*.p8
+*.p12
+*.pem
+*.der
+*.crt
+*.cer
+*.csr
+*.pfx
+*.key
 
+# Firebase / platform secrets
+google-services.json
+GoogleService-Info.plist
+
+# Environment and local secrets
 .env
 .env.*
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+.envrc
 env.json
 assets/env.json
+assets/env.*.json
+env.*.local
+secret.*
+*.secret
+.secrets/
+secrets/
 
+# Logs and local diagnostics
+*.class
+*.log
+*.pyc
+*.pyo
 build_*.txt
 build_err.txt
 build_result.txt
@@ -52,42 +83,15 @@ build_stdout.txt
 build_verbose.txt
 flutter_*.log
 terminal.txt
+
+# Local screenshots and scratch assets
 Screenshot*.png
-error*.png
-
-*.g.dart
-*.freezed.dart
-
-# Local secrets and credentials
-*.pem
-*.key
-*.p8
-*.p12
-*.jks
-*.keystore
-*.der
-*.crt
-*.cer
-*.csr
-*.pfx
-*.mobileprovision
-google-services.json
-GoogleService-Info.plist
-.envrc
-.secrets/
-secrets/
-secret.*
-*.secret
-
-# Local environment variants
-assets/env.*.json
-env.*.local
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Local captures and scratch files
 Screenshot*.jpg
 Screenshot*.jpeg
-*.orig
+error*.png
+
+# Misc local artifacts
+migrate_working_dir/
+
+# Keep shareable examples and generated source checked in
+!env.example.json
