@@ -219,3 +219,4 @@ Backend-часть проекта построена на Supabase:
 - основной репозиторий: `https://github.com/SilaVoin/DeskflowPrj.git`
 - локальные секреты и runtime-конфиги не должны попадать в git
 - скриншоты для README лежат в `assets/readme/`
+# deskflow
